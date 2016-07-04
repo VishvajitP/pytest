@@ -33,3 +33,5 @@ env/
 .coverage
 .ropeproject
 .idea
+config.bat
+node_modules
