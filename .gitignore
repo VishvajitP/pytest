@@ -37,3 +37,5 @@ env/
 .ropeproject
 .idea
 .hypothesis
+config.bat
+node_modules
